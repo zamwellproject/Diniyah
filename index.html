@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maktabah Diniyah — Kurikulum Semester 1 (Grade 10)</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#F7F5F0] text-[#18181B] min-h-screen flex flex-col selection:bg-zinc-900 selection:text-white">
 
+  <!-- Masthead Navigation -->
+  <header class="sticky top-0 z-50 bg-[#F7F5F0]/95 backdrop-blur-md border-b border-[#DCD6CA]">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <button onclick="router.navigate('home')" class="text-left focus:outline-none group">
+        <span class="font-display text-2xl font-bold tracking-tight text-zinc-900 group-hover:opacity-75 transition-opacity">
+          Maktabah Diniyah
+        </span>
+        <span class="block text-[11px] uppercase tracking-[0.2em] text-zinc-500 font-semibold mt-0.5">
+          Kurikulum Semester I • Kelas X
+        </span>
+      </button>
+
+      <nav class="hidden md:flex items-center gap-6">
+        <button onclick="router.navigate('home')" class="text-xs font-bold uppercase tracking-wider text-zinc-900 pb-1 border-b-2 border-zinc-900">Indeks Kitab</button>
+        <button onclick="router.loadSubject('arabic')" class="text-xs font-semibold uppercase tracking-wider text-orange-900 hover:opacity-75 transition-opacity">Arabic</button>
+        <button onclick="router.loadSubject('nahwu')" class="text-xs font-semibold uppercase tracking-wider text-blue-950 hover:opacity-75 transition-opacity">Nahwu</button>
+        <button onclick="router.loadSubject('shorof')" class="text-xs font-semibold uppercase tracking-wider text-emerald-950 hover:opacity-75 transition-opacity">Shorof</button>
+        <button onclick="router.loadSubject('aqidah')" class="text-xs font-semibold uppercase tracking-wider text-purple-950 hover:opacity-75 transition-opacity">Aqidah</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main id="app-container" class="flex-1 max-w-7xl w-full mx-auto px-6 py-12">
+    <!-- Konten dinamis dirender melalui JavaScript -->
+  </main>
+
+  <!-- Footer Akademik -->
+  <footer class="border-t border-[#DCD6CA] py-8 text-center text-xs text-zinc-500 font-medium">
+    Kompendium Pembelajaran Diniyah Tingkat Menengah • Berdasarkan Standar Kitab Asas 1
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
