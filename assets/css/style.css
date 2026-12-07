@@ -1,0 +1,56 @@
+:root {
+  --bg-main: #F7F5F0;
+  --text-main: #18181B;
+  --border-subtle: #DCD6CA;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  background-image: radial-gradient(#D8D3C8 0.6px, transparent 0.6px);
+  background-size: 24px 24px;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+
+.arabic {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+  line-height: 2.3;
+}
+
+/* Tema Warna Spesifik per Mata Pelajaran (Penerapan DKV) */
+body.theme-arabic {
+  --theme-primary: #9A3412;
+  --theme-soft: #FFF7ED;
+  --theme-border: #FDBA74;
+}
+
+body.theme-nahwu {
+  --theme-primary: #1E3A8A;
+  --theme-soft: #EFF6FF;
+  --theme-border: #93C5FD;
+}
+
+body.theme-shorof {
+  --theme-primary: #065F46;
+  --theme-soft: #ECFDF5;
+  --theme-border: #6EE7B7;
+}
+
+body.theme-aqidah {
+  --theme-primary: #581C87;
+  --theme-soft: #FAF5FF;
+  --theme-border: #D8B4FE;
+}
+
+.theme-card-hover {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+.theme-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.08);
+}
