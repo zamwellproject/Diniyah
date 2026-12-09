@@ -4,26 +4,26 @@
 const DAFTAR_PELAJARAN = [
   {
     nama: "Aqidah",
-    deskripsi: "Tauhid, rukun iman, dan pembahasan dalil pokok keyakinan.",
-    url: "https://contoh-link-aqidah.github.io",
+    deskripsi: "Persiapan ASAS, materi dan latihan soal",
+    url: "https://zamwellproject.github.io/Aqidah",
     warna: "#0A8491" // Toska
   },
   {
     nama: "Bahasa Arab",
-    deskripsi: "Kosakata harian, hiwar, dan pemahaman teks bacaan.",
-    url: "https://contoh-link-arabic.github.io",
+    deskripsi: "Persiapan ASAS, materi dan latihan soal",
+    url: "https://zamwellproject.github.io/Arabic",
     warna: "#0066CC" // Biru
   },
   {
     nama: "Nahwu",
-    deskripsi: "Kaidah i'rab, susunan kalimat, dan kedudukan kata.",
-    url: "https://contoh-link-nahwu.github.io",
+    deskripsi: "Persiapan ASAS, materi dan latihan soal",
+    url: "https://zamwellproject.github.io/Nahwu",
     warna: "#5856D6" // Indigo
   },
   {
     nama: "Shorof",
-    deskripsi: "Perubahan bentuk kata, wazan fi'il, dan tashrif.",
-    url: "https://contoh-link-shorof.github.io",
+    deskripsi: "Persiapan ASAS, materi dan latihan soal",
+    url: "https://zamwellproject.github.io/Shorf",
     warna: "#FF9500" // Jingga
   }
 ];
