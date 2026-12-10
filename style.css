@@ -3,7 +3,6 @@
   --bg-surface: #FFFFFF;
   --ink-primary: #1D1D1F;
   --ink-secondary: #515154;
-  --ink-tertiary: #86868B;
   --border-hairline: rgba(0, 0, 0, 0.08);
   --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.03);
   --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.08);
@@ -37,17 +36,32 @@ body {
   margin-bottom: 36px;
 }
 
-.portal-badge {
+.portal-badge-btn {
   display: inline-block;
-  font-size: 0.75rem;
+  font-family: var(--font-main);
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #0066CC;
   background: #EBF3FC;
-  padding: 5px 14px;
+  border: 1px solid rgba(0, 102, 204, 0.18);
+  padding: 7px 16px;
   border-radius: 999px;
   margin-bottom: 14px;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.portal-badge-btn:hover {
+  background: #DCEBFA;
+  transform: translateY(-1px);
+}
+
+.portal-badge-btn.is-games {
+  color: #7A3E00;
+  background: #FFF2E0;
+  border-color: rgba(255, 149, 0, 0.28);
 }
 
 .portal-header h1 {
@@ -67,6 +81,10 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 16px;
+}
+
+.hidden {
+  display: none;
 }
 
 .subject-btn {
@@ -110,7 +128,4 @@ body {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--card-accent, #0066CC);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
 }
