@@ -12,13 +12,18 @@
 <body>
   <main class="portal-wrap">
     <header class="portal-header">
-      <span class="portal-badge">Portal Materi &amp; Latihan</span>
-      <h1>Belajar Diniyah Aja</h1>
-      <p>Pilih mata pelajaran di bawah ini untuk langsung membuka materi dan evaluasi.</p>
+      <button type="button" class="portal-badge-btn" id="btnToggleView">
+        Portal Materi &amp; Latihan
+      </button>
+      <h1 id="pageTitle">Belajar Diniyah Aja</h1>
+      <p id="pageSubtitle">Pilih mata pelajaran di bawah ini untuk langsung membuka materi dan evaluasi.</p>
     </header>
 
-    <!-- Daftar tombol pelajaran akan otomatis dirender di sini oleh script.js -->
+    <!-- TAMPILAN 1: DAFTAR PELAJARAN -->
     <section class="subject-grid" id="subjectGrid"></section>
+
+    <!-- TAMPILAN 2: MINI GAMES -->
+    <section class="subject-grid hidden" id="minigamesGrid"></section>
   </main>
 
   <script src="script.js"></script>
