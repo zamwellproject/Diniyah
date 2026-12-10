@@ -39,9 +39,9 @@ const DAFTAR_PELAJARAN = [
 // =========================================================================
 const DAFTAR_MINI_GAMES = [
   {
-    nama: "Tebak Wazan Shorof",
+    nama: "Tebak Wazan Shorof Hehe...",
     deskripsi: "Latihan cepat menebak perubahan bentuk kata dan wazan.",
-    url: "https://contoh-game-wazan.github.io",
+    url: "https://www.crazygames.com/",
     warna: "#FF9500"
   },
   {
