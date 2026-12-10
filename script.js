@@ -1,36 +1,36 @@
 // =========================================================================
-// 1. DAFTAR PELAJARAN
+// 1. DAFTAR PELAJARAN (Tinggal tambah objek baru di sini)
 // =========================================================================
 const DAFTAR_PELAJARAN = [
   {
     nama: "Aqidah",
-    deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
+    deskripsi: "Persiapan ASAS, materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Aqidah",
     warna: "#0A8491"
   },
   {
     nama: "Bahasa Arab",
-    deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
+    deskripsi: "Persiapan ASAS, materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Arabic",
     warna: "#0066CC"
   },
   {
     nama: "Nahwu",
-    deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
+    deskripsi: "Persiapan ASAS, materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Nahwu",
     warna: "#5856D6"
   },
   {
     nama: "Shorof",
-    deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
+    deskripsi: "Persiapan ASAS, materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Shorf",
     warna: "#FF9500"
   },
   {
     nama: "Tafsir",
-    deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
+    deskripsi: "Persiapan ASAS, materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Tafsir",
-    warna: "#D0F0C0"
+    warna: "#2E7D32"
   }
 ];
 
@@ -73,27 +73,34 @@ function buatKartu(item, labelAksi) {
   `;
 }
 
-subjectGrid.innerHTML = DAFTAR_PELAJARAN.map(item => buatKartu(item, "Buka Pelajaran")).join("");
-minigamesGrid.innerHTML = DAFTAR_MINI_GAMES.map(item => buatKartu(item, "Mainkan")).join("");
+if (subjectGrid) {
+  subjectGrid.innerHTML = DAFTAR_PELAJARAN.map(item => buatKartu(item, "Buka Pelajaran")).join("");
+}
+
+if (minigamesGrid) {
+  minigamesGrid.innerHTML = DAFTAR_MINI_GAMES.map(item => buatKartu(item, "Mainkan")).join("");
+}
 
 let sedangDiGames = false;
 
-btnToggleView.addEventListener("click", () => {
-  sedangDiGames = !sedangDiGames;
+if (btnToggleView) {
+  btnToggleView.addEventListener("click", () => {
+    sedangDiGames = !sedangDiGames;
 
-  if (sedangDiGames) {
-    subjectGrid.classList.add("hidden");
-    minigamesGrid.classList.remove("hidden");
-    btnToggleView.textContent = "Kembali ke Beranda Pelajaran";
-    btnToggleView.classList.add("is-games");
-    pageTitle.textContent = "Mini Games Diniyah";
-    pageSubtitle.textContent = "Pilih permainan edukatif di bawah ini untuk menguji hafalan dan kaidah.";
-  } else {
-    minigamesGrid.classList.add("hidden");
-    subjectGrid.classList.remove("hidden");
-    btnToggleView.textContent = "Portal Materi & Latihan";
-    btnToggleView.classList.remove("is-games");
-    pageTitle.textContent = "Belajar Diniyah Aja";
-    pageSubtitle.textContent = "Pilih mata pelajaran di bawah ini untuk langsung membuka materi dan evaluasi.";
-  }
-});
+    if (sedangDiGames) {
+      subjectGrid?.classList.add("hidden");
+      minigamesGrid?.classList.remove("hidden");
+      btnToggleView.textContent = "Kembali ke Beranda Pelajaran";
+      btnToggleView.classList.add("is-games");
+      if (pageTitle) pageTitle.textContent = "Mini Games Diniyah";
+      if (pageSubtitle) pageSubtitle.textContent = "Pilih permainan edukatif di bawah ini untuk menguji hafalan dan kaidah.";
+    } else {
+      minigamesGrid?.classList.add("hidden");
+      subjectGrid?.classList.remove("hidden");
+      btnToggleView.textContent = "Portal Materi & Latihan";
+      btnToggleView.classList.remove("is-games");
+      if (pageTitle) pageTitle.textContent = "Belajar Diniyah Aja";
+      if (pageSubtitle) pageSubtitle.textContent = "Pilih mata pelajaran di bawah ini untuk langsung membuka materi dan evaluasi.";
+    }
+  });
+}
