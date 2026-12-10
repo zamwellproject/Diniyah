@@ -26,7 +26,7 @@ const DAFTAR_PELAJARAN = [
     url: "https://zamwellproject.github.io/Shorf",
     warna: "#FF9500"
   }
-   {
+  {
     nama: "Tafsir",
     deskripsi: "Persiapan ASAS,materi ringkas dan latihan soal.",
     url: "https://zamwellproject.github.io/Tafsir",
